@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main()
+{
+    int i = 1;
+    long long int product  = 1;
+    
+    while (i <= 15)
+    {
+        product = product * i;
+        
+        if (i == 15)
+        {
+            printf("Current number :%d\n", i);
+            printf("Current product: %lld\n", product);
+        }
+        
+            i++;
+    }
+    
+    return 0;
+}
