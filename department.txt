@@ -1,0 +1,42 @@
+#include <stdio.h>
+
+int main()
+{
+    int cse, ece, mech;
+
+    printf("Number of students placed in CSE: ");
+    scanf("%d", &cse);
+
+    printf("Number of students placed in ECE: ");
+    scanf("%d", &ece);
+
+    printf("Number of students placed in MECH: ");
+    scanf("%d", &mech);
+
+    if (cse < 0 || ece < 0 || mech < 0)
+    {
+        printf("Input is invalid");
+    }
+    else if (cse == ece && ece == mech)
+    {
+        printf("None of the department has got the highest placement");
+    }
+    else if (cse > ece && cse > mech)
+    {
+        printf("CSE");
+    }
+    else if (ece > cse && ece > mech)
+    {
+        printf("ECE");
+    }
+    else if (mech > cse && mech > ece)
+    {
+        printf("MECH");
+    }
+    else
+    {
+        printf("None of the department has got the highest placement");
+    }
+
+    return 0;
+}
